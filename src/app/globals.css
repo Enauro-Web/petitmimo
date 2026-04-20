@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Paleta Petit&Co */
+  --color-brand-50:  #fff1f3;
+  --color-brand-100: #ffe4e8;
+  --color-brand-200: #fecdd4;
+  --color-brand-300: #fda4b3;
+  --color-brand-400: #fb7190;
+  --color-brand-500: #f43f5e;
+  --color-brand-600: #e11d48;
+  --color-brand-700: #be123c;
+  --color-brand-800: #9f1239;
+  --color-brand-900: #881337;
+
+  --color-warm-50:  #fdf8f4;
+  --color-warm-100: #faf0e8;
+  --color-warm-200: #f5e0cc;
+  --color-warm-300: #edcaaa;
+  --color-warm-400: #e2ab80;
+  --color-warm-500: #d4895a;
+
+  /* Tipografía */
+  --font-display: var(--font-playfair);
+  --font-sans:    var(--font-dm-sans);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fffbf8;
+  color: #1c1917;
+  font-family: var(--font-dm-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}

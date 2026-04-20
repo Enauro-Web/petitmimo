@@ -1,0 +1,23 @@
+# PostgreSQL compartido con otros proyectos (postgres-capynex en puerto 5432)
+# Para iniciar el contenedor: docker start postgres-capynex
+# Para crear la BD si no existe:
+#   docker exec postgres-capynex psql -U admin -d capynexdb -c "CREATE DATABASE petitco;"
+#
+# Si prefieres un contenedor dedicado en puerto 5433, descomenta lo siguiente:
+#
+# services:
+#   postgres:
+#     image: postgres:16-alpine
+#     container_name: petitco_db
+#     restart: unless-stopped
+#     environment:
+#       POSTGRES_USER: petitco
+#       POSTGRES_PASSWORD: petitco_dev
+#       POSTGRES_DB: petitco
+#     ports:
+#       - "5433:5432"
+#     volumes:
+#       - postgres_data:/var/lib/postgresql/data
+#
+# volumes:
+#   postgres_data:
